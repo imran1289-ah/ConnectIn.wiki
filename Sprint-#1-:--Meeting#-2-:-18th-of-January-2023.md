@@ -12,15 +12,11 @@
 
 Divided the workload of visions document:
 
-*Imran : 1.1 AND 1.2
-
-*Alp and Joe : 1.3
-
-*Kunal and Meet : 1.4 
-
-*Anna and Hao YI : 1.5
-
-*Rohan and Titouan : 1,6
+* Imran : 1.1 AND 1.2
+* Alp and Joe : 1.3
+* Kunal and Meet : 1.4 
+* Anna and Hao YI : 1.5
+* Rohan and Titouan : 1,6
 
 
 
@@ -29,4 +25,4 @@ Divided the workload of visions document:
 
 **To do:**
 * For Thursday : Have a meeting to write and vote on user stories
-
+* For Friday : Have a meeting to write figma (Tentative)
