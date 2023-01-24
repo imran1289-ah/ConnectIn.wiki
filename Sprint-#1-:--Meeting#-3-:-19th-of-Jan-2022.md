@@ -18,4 +18,4 @@
 ***
 
 **To do:**
-* For Saturday: Collect all the votes and have a meeting to discuss results
+* For Friday : Collect all the votes and have a meeting to discuss results
