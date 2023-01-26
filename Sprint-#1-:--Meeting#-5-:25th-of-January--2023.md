@@ -16,6 +16,6 @@
 ***
 
 **To Do**
-*For Thursday : Finish setting up the database and sign in
-*For Friday : Finish Log in feature
-*For Saturday: Finish Documentation
+* For Thursday : Finish setting up the database and sign in
+* For Friday : Finish Log in feature
+* For Saturday: Finish Documentation
