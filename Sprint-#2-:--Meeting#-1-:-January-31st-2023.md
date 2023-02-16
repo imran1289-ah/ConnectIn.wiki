@@ -10,9 +10,9 @@
 **Work Done:**
 * Distributed Sprint 2 user stories and some other work (this is tentative): 
 * [Issue#52](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/526) Imran
-* [Issue#39](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/39) Alp
+* [Issue#39](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/39) Alp, Titouan
 * Figma prototype for sprint 3 features Alp
-* [Issue#46](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/46) Titouan
+* [Issue#46](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/46) Titouan, Alp
 * [Issue#32](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/32)  Rohan
 * [Issue#33](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/33) Kunal
 * [Issue#34](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/34) Meet
