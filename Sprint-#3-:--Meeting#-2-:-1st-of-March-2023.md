@@ -14,7 +14,7 @@ Mini teams defined to finish new set of tasks:
 * [Issue#45](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/45) Anna, Kunal,  Rohan, Joe, Meet
 * [Issue#44](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/44)  Hao Yi, Alp
 * [Issue#38](https://github.com/imran1289-ah/SOEN390-Team05-W23/issues/38) Anna,Kunal,  Rohan, Joe, Meet
-
+Talked about discussion with the stakeholder held the day before. Talked about visual changes still needed.
 
 
 
