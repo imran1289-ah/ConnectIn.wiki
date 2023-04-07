@@ -2,7 +2,7 @@
 * Date: 4th of  March 2023
 * Time: 8:00 ~ 10:00 PM
 * Duration: 2 hour
-* Participants: Imran Ahmed (40172931 Leader), Ali Alp Erdinc (40172910), Titouan Sablé (40179062),   Rohan Das (40177213)
+* Participants: Imran Ahmed (40172931 Leader), Joe El-Khoury (40173108), Ali Alp Erdinc (40172910),  Rohan Das (40177213)
 * Subjects: Started talking about sprint 4 and what are the first tasks to do for dependecies.
 
 ***
