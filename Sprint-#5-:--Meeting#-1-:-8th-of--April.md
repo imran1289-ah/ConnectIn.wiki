@@ -20,9 +20,9 @@
 * pending connections: Alp, Titouan
 * chat page: Joe, Anna, Kunal
 * DM report: Anna, Kunal
-**System Tests :**
+*  **System Tests :**
 * system testing: Joe, Alp, Anna
-**Additional Changes :**
+* **Additional Changes :**
 * dm reports Joe, Anna
 * admin  edit user account Imran, Rohan
 
